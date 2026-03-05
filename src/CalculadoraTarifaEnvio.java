@@ -7,7 +7,8 @@ public class CalculadoraTarifaEnvio {
         if (n < 0 || c < 0) {
             throw new IllegalArgumentException("El número de paquetes y el coste base deben ser positivos.");
 
-             Descuento;
+
+            double Descuento
 
             if (n > 20) {
                 Descuento = 0.25; // 25% de descuento en el envío
